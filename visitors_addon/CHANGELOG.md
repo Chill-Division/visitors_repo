@@ -1,3 +1,11 @@
+## 1.1.2
+
+A small update behind the scenes. Nothing changes in how Visitors works.
+
+### Minor bug fixes and reliability improvements
+
+- Updated Visitors to run on newer versions of PHP, so it keeps installing and updating smoothly as Home Assistant moves to newer system software.
+
 ## 1.1.1
 
 A small tidy-up. Nothing changes in how Visitors works.
