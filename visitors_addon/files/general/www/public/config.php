@@ -2,7 +2,7 @@
 
 // The add-on's version, shown in the header and used to cache-bust the CSS
 // and JS. Keep it in step with version: in visitors_addon/config.yaml.
-define('VISITORS_VERSION', '1.1.1');
+define('VISITORS_VERSION', '1.1.2');
 
 date_default_timezone_set('Pacific/Auckland');
 
